@@ -1,0 +1,7 @@
+name: milk10k
+root: data/milk10k
+split_file: splits/milk10k.csv
+fractions: [0.6, 0.15, 0.25]
+drop_classes: [MAL_OTH]
+split_seed: 0
+image_types: [dermoscopic, "clinical: close-up"]

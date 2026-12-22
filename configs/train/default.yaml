@@ -1,0 +1,15 @@
+epochs: 30
+batch_size: 128
+lr: 1.0e-4
+weight_decay: 0.05
+loss:
+  beta: 0.999
+onecycle:
+  pct_start: 0.1
+  div_factor: 25.0
+  final_div_factor: 10000.0
+num_workers: 8
+amp: fp16
+accum_steps: 1
+limit_batches: null
+deterministic: false  # true forces math attention + no cuDNN autotune: bitwise repeatable but much slower

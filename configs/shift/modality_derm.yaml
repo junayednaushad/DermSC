@@ -1,0 +1,6 @@
+name: modality_derm
+dataset: milk10k
+train:
+  image_type: dermoscopic
+shifted:
+  image_type: "clinical: close-up"

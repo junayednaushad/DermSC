@@ -1,0 +1,7 @@
+defaults:
+  - override /dataset@_global_.dataset: derm12345_sub
+
+name: subclass
+train: {}
+shifted:
+  holdout: [acb, ajb, acd, ajd, alm, anm, ls, sk, la]  # labels withheld from train/val/test_id; their images form test_shift

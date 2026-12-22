@@ -1,0 +1,8 @@
+name: derm12345
+root: data/derm12345
+split_file: splits/derm12345_main_class_1.csv
+fractions: [0.65, 0.15, 0.20]   # test = official test split; val is a patient-disjoint part of official train
+split_seed: 0
+label_col: main_class_1          # classifier label and stratification column
+min_test_images: 0               # drop labels with fewer official test images (before splitting)
+group_col: patient_id

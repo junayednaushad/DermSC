@@ -1,0 +1,7 @@
+name: fitz17k
+root: data/fitzpatrick17k
+split_file: splits/fitz17k.csv
+fractions: [0.6, 0.15, 0.25]
+split_seed: 0
+label_col: label
+drop_qc: ["3 Wrongly labelled"]

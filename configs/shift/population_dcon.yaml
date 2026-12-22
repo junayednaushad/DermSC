@@ -1,0 +1,9 @@
+defaults:
+  - override /dataset@_global_.dataset: population
+
+name: population_dcon
+train:
+  source: dermacon
+shifted:
+  source: fitz17k
+  split: all         # the whole shifted dataset is the shifted test set

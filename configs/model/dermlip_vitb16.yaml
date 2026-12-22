@@ -1,0 +1,10 @@
+name: dermlip_vitb16
+hf_id: redlessone/DermLIP_ViT-B-16
+pooling: visual
+feature_dim: 768        # pre-projection pooled token (visual.proj dropped)
+source: open_clip
+image:
+  size: 224
+  mean: [0.48145466, 0.4578275, 0.40821073]
+  std: [0.26862954, 0.26130258, 0.27577711]
+  interpolation: bicubic

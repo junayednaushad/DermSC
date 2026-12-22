@@ -1,0 +1,10 @@
+name: vit_b16
+hf_id: google/vit-base-patch16-224
+pooling: cls
+feature_dim: 768
+source: transformers
+image:
+  size: 224
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+  interpolation: bilinear

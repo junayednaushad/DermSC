@@ -1,0 +1,10 @@
+name: default
+normalize: false          # use L2-normalised embeddings + the l2/ probe outputs; CSFs become MSR++ / TS++ / MD++ / RMD++
+metrics: [aurc, augrc]    # each reported unweighted and class-balanced (bal_*); eaurc / auroc / fpr95 available but off
+weightings: [balanced]    # class weights for the weighted metrics: balanced (bal_*) | effective_number (en_*, beta = train.loss.beta)
+msr: {}
+pe: {eps: 1.0e-12}       # negative predictive entropy of the softmax
+mls: {}                  # maximum logit of the probe
+ts: {k: 10, alpha: 0.0, filtering: none, min_dist: 1.0e-12}   # filtering: none | density | uncertainty
+md: {tied: true, relative: false, shrinkage: ledoit_wolf, matched: false}   # shrinkage: ledoit_wolf | oas | none | float
+rmd: {tied: true, relative: true, shrinkage: ledoit_wolf, matched: true}   # matched: same shrinkage for class + background cov

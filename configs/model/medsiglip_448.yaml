@@ -1,0 +1,10 @@
+name: medsiglip_448
+hf_id: google/medsiglip-448
+pooling: pooler
+feature_dim: 1152
+source: transformers
+image:
+  size: 448
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+  interpolation: bicubic

@@ -1,0 +1,37 @@
+defaults:
+  - dataset: milk10k
+  - shift: modality_derm
+  - model: vit_b16
+  - train: default
+  - probe: logreg
+  - scorer: default
+  - _self_
+
+seed: 0
+seeds: [0, 1, 2, 3, 4]    # seeds of the finetuned runs
+tag: null            # optional suffix for run name / checkpoint dir, e.g. lr1e-05
+overwrite: false
+ckpt_root: outputs/checkpoints
+embed_root: outputs/embeddings
+probe_root: outputs/probes
+sc_root: outputs/sc
+ckpt: null           # checkpoint for extract; default {ckpt_root}/{shift}/{model}/seed{seed}/{tag}/best.pt
+frozen: false        # extract from the pretrained backbone instead of a finetuned checkpoint
+
+extract:
+  batch_size: 256
+  num_workers: 8
+  amp: fp16
+  limit_batches: null
+
+wandb:
+  project: DermSC
+  entity: null     # null = your default W&B entity
+  mode: online       # online | offline | disabled
+  group: null
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: outputs/${hydra:job.name}/${now:%Y-%m-%d_%H-%M-%S}

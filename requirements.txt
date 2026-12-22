@@ -1,0 +1,18 @@
+# Python 3.12, CUDA 12.6
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.12.0+cu126
+torchvision==0.27.0+cu126
+transformers==5.9.0
+open_clip_torch==3.3.0
+hydra-core==1.3.2
+omegaconf==2.3.0
+wandb==0.27.0
+numpy==2.4.4
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.8.0
+joblib==1.5.3
+faiss-cpu==1.15.0
+matplotlib==3.10.9
+pillow==12.2.0
+-e .

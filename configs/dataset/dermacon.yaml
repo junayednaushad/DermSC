@@ -1,0 +1,7 @@
+name: dermacon
+root: data/DermaCon-IN
+split_file: splits/dermacon.csv
+fractions: [0.6, 0.15, 0.25]
+split_seed: 0
+label_col: Disease_label
+group_col: Subject_ID

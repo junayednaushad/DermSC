@@ -1,0 +1,10 @@
+defaults:
+  - override /dataset@_global_.dataset: derm12345_new
+
+name: newclass
+train: {}
+shifted:
+  holdout: [ajd, bcc, cjb, df, ha, la]   # all six leave training; `groups` only splits the evaluation
+  groups:
+    easy: [df, ha, la]                  # far-OOD: no close sibling left in training
+    hard: [ajd, bcc, cjb]               # near-OOD: ajb / scc / ccb remain (finetuned-DermLIP leave-one-class-out separability)

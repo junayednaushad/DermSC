@@ -1,0 +1,6 @@
+defaults:
+  - derm12345_sub
+
+split_file: splits/derm12345_label.csv
+label_col: label
+min_test_images: 10
