@@ -1,4 +1,4 @@
-# DermSC: A Holistic Selective Classification Benchmark for Dermatology
+# DermSC: A Holistic Selective Classification Benchmark for Dermatology (under review MIDL 2027)
 
 DermSC evaluates confidence scoring functions (CSFs) for selective classification under four distribution shifts in dermatology: modality, sub-class, new-class and population. In-distribution (ID) and distribution-shifted (DS) test data are evaluated together with class-balanced weights.
 
